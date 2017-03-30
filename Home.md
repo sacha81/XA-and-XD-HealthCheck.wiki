@@ -11,8 +11,8 @@ Welcome to the XA-and-XD-HealthCheck wiki!
 ****A:**** Run the Script non interactive, see https://github.com/sacha81/XA-and-XD-HealthCheck/issues/28
 
 
-# Known Erros:
+# Known Errors:
 
 ****Error Message on LHC**** Farms without the ability to handle Local Host Cache will present an Error message. This is currently not handled by the Script.
-
-****Performance Counters on non english OS **** The performance counter currently are only handlet correct on OS installed in english, Multilanguage would be possible (http://www.powershellmagazine.com/2013/07/19/querying-performance-counters-from-powershell/) but is not yet implemented. 
+<br>
+****Performance Counters on non english OS**** The performance counter currently are only handlet correct on OS installed in english, Multilanguage would be possible (http://www.powershellmagazine.com/2013/07/19/querying-performance-counters-from-powershell/) but is not yet implemented. 
