@@ -9,6 +9,7 @@ Welcome to the XA-and-XD-HealthCheck wiki!
 
 ****Q:**** I receive Error: "New-Variable : Cannot overwrite variable EnvironmentName " <br>
 ****A:**** Run the Script non interactive, see https://github.com/sacha81/XA-and-XD-HealthCheck/issues/28
+****A2:**** Take Version > 1.28 there are fixed some Bugs.
 
 
 # Known Errors:
